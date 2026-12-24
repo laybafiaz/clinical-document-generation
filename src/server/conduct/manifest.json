@@ -1,0 +1,25 @@
+{
+  "composite": "{role}/{roleVersion}+gov/{govVersion}",
+  "layers": [
+    {
+      "id": "governance",
+      "version": 3,
+      "sha256": "10ce088615fe9286af8ccb27b3b62c54507c51683cc9fd5cb9db11b7c4f8bcc1"
+    },
+    {
+      "id": "builder",
+      "version": 1,
+      "sha256": "e59770c3cd191a47ca2cfa6134c57ded6a11511fcb08717822a36dcf7deb0798"
+    },
+    {
+      "id": "test-writer",
+      "version": 2,
+      "sha256": "eee3be5dca7a0f0f5bdfa969ecc386acfed457a876b917675c7d1999bce25e05"
+    },
+    {
+      "id": "document-drafter",
+      "version": 3,
+      "sha256": "5a74a1659ea4a52737a6a68b223c568ba0a839ca2f6943e5e878f6716ed33064"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# No *.md rule: src/data/skills/*.md and src/data/sources/*.md are read at
+# runtime; excluding them would ship an app with an empty registry. Only this
+# folder's own documents are left out.
+README.md
+DEPLOYMENT.md
+deploy
+evidence
+node_modules
+.next
+.next-verify
+.next-deploycheck
+*.tsbuildinfo
+.env
+.env.*
+.git
+.DS_Store
+.vscode
+.idea

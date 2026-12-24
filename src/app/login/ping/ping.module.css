@@ -1,0 +1,253 @@
+/* Same design language as the app, but a dark surface so reviewers can see
+   they left DocForge and landed on the sign-on page. */
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 32px 24px;
+  background: #111;
+}
+
+.sim {
+  width: min(440px, 100%);
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.35);
+  border-radius: 8px;
+  font-size: 11px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}
+
+.card {
+  width: min(440px, 100%);
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 32px 28px;
+}
+
+.logo {
+  display: block;
+  margin: 0 0 22px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #111;
+}
+
+.heading {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111;
+}
+
+.sub {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.error {
+  margin: 18px 0 0;
+  padding: 11px 14px;
+  border-radius: 8px;
+  background: #fdecea;
+  color: #b42318;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.group {
+  margin: 22px 0 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.legend {
+  padding: 0;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #111;
+}
+
+.option,
+.optionActive {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 11px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: #c7cbd1;
+  background: #fafafa;
+}
+
+.optionActive {
+  border-color: #6b38fb;
+  background: #f7f4ff;
+}
+
+.radio {
+  margin: 3px 0 0;
+  accent-color: #6b38fb;
+  flex: none;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  border-radius: 50%;
+  background: #111;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.optionText {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.optionTop {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 14px;
+  color: #111;
+}
+
+.role {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b38fb;
+}
+
+.optionMeta {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.optionBlurb {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9ca3af;
+}
+
+.edge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 12px;
+  color: #6b7280;
+  cursor: pointer;
+}
+
+.edge input {
+  accent-color: #6b38fb;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.primary {
+  flex: 1;
+  min-height: 44px;
+  padding: 11px 24px;
+  border: 0;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary:hover {
+  background: #2a2a2a;
+}
+
+.secondary {
+  min-height: 44px;
+  padding: 11px 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fff;
+  color: #111;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondary:hover {
+  background: #f6f7f9;
+}
+
+.working {
+  display: grid;
+  place-items: center;
+  gap: 10px;
+  padding: 26px 0 30px;
+}
+
+.spinner {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2.5px solid #e5e7eb;
+  border-top-color: #6b38fb;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.workingText {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+}
+
+.workingSub {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.foot {
+  width: min(440px, 100%);
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.65);
+  text-align: center;
+}
+
+.foot code {
+  color: rgba(255, 255, 255, 0.88);
+}

@@ -1,0 +1,549 @@
+{
+ "csr": {
+  "version": 1,
+  "bodyStart": 225,
+  "bodyEnd": 4745,
+  "blocks": [
+   {
+    "start": 225,
+    "end": 436,
+    "kind": "boilerplate",
+    "text": "Clinical Study Report Template"
+   },
+   {
+    "start": 436,
+    "end": 657,
+    "kind": "instruction",
+    "text": "Instructions: delete this page before issue."
+   },
+   {
+    "start": 657,
+    "end": 853,
+    "kind": "heading",
+    "text": "Introduction"
+   },
+   {
+    "start": 853,
+    "end": 1092,
+    "kind": "instruction",
+    "text": "Describe the background of the study and its rationale."
+   },
+   {
+    "start": 1092,
+    "end": 1301,
+    "kind": "placeholder",
+    "text": "[Insert the introduction]"
+   },
+   {
+    "start": 1301,
+    "end": 1497,
+    "kind": "heading",
+    "text": "Study Design"
+   },
+   {
+    "start": 1497,
+    "end": 1751,
+    "kind": "boilerplate",
+    "text": "This paragraph must never change: the design follows protocol XY-0001."
+   },
+   {
+    "start": 1751,
+    "end": 2089,
+    "kind": "placeholder",
+    "text": "Click or tap here to enter text."
+   },
+   {
+    "start": 2089,
+    "end": 2289,
+    "kind": "heading",
+    "text": "Study Population"
+   },
+   {
+    "start": 2289,
+    "end": 3281,
+    "kind": "table",
+    "text": "Subject Age band"
+   },
+   {
+    "start": 3281,
+    "end": 3507,
+    "kind": "body",
+    "text": "Example population text from the template."
+   },
+   {
+    "start": 3507,
+    "end": 3697,
+    "kind": "heading",
+    "text": "Safety"
+   },
+   {
+    "start": 3697,
+    "end": 3934,
+    "kind": "instruction",
+    "text": "Guidance: list every adverse event by preferred term."
+   },
+   {
+    "start": 3934,
+    "end": 4129,
+    "kind": "heading",
+    "text": "Conclusions"
+   },
+   {
+    "start": 4129,
+    "end": 4348,
+    "kind": "placeholder",
+    "text": "Enter the conclusions."
+   },
+   {
+    "start": 4348,
+    "end": 4540,
+    "kind": "heading",
+    "text": "Appendix"
+   },
+   {
+    "start": 4540,
+    "end": 4745,
+    "kind": "placeholder",
+    "text": "[Insert the appendix]"
+   }
+  ],
+  "anchors": [
+   {
+    "block": 2,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "1.",
+    "text": "Introduction",
+    "key": "introduction",
+    "end": 5,
+    "rangeEnd": 5
+   },
+   {
+    "block": 5,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "2.",
+    "text": "Study Design",
+    "key": "study-design",
+    "end": 8,
+    "rangeEnd": 11
+   },
+   {
+    "block": 8,
+    "styleId": "Heading2",
+    "level": 2,
+    "number": "2.1",
+    "text": "Study Population",
+    "key": "study-population",
+    "end": 11,
+    "rangeEnd": 11
+   },
+   {
+    "block": 11,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "3.",
+    "text": "Safety",
+    "key": "safety",
+    "end": 13,
+    "rangeEnd": 13
+   },
+   {
+    "block": 13,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "4.",
+    "text": "Conclusions",
+    "key": "conclusions",
+    "end": 15,
+    "rangeEnd": 15
+   },
+   {
+    "block": 15,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "5.",
+    "text": "Appendix",
+    "key": "appendix",
+    "end": 17,
+    "rangeEnd": 17
+   }
+  ],
+  "styles": {
+   "body": "BodyText",
+   "bullet": "ListBullet",
+   "number": "ListNumber",
+   "table": "TableGrid",
+   "caption": "Caption",
+   "heading1": "Heading1",
+   "heading2": "Heading2",
+   "defined": {
+    "bullet": true,
+    "number": true,
+    "table": true,
+    "caption": true
+   }
+  },
+  "contentWidthPx": 624
+ },
+ "mixedRuns": {
+  "version": 1,
+  "bodyStart": 225,
+  "bodyEnd": 1057,
+  "blocks": [
+   {
+    "start": 225,
+    "end": 414,
+    "kind": "heading",
+    "text": "Intro"
+   },
+   {
+    "start": 414,
+    "end": 596,
+    "kind": "instruction",
+    "text": "Italic blue hidden"
+   },
+   {
+    "start": 596,
+    "end": 711,
+    "kind": "boilerplate",
+    "text": "Markedplain tail"
+   },
+   {
+    "start": 711,
+    "end": 811,
+    "kind": "boilerplate",
+    "text": "A B C D & E"
+   },
+   {
+    "start": 811,
+    "end": 909,
+    "kind": "boilerplate",
+    "text": "Styled run text"
+   },
+   {
+    "start": 909,
+    "end": 1057,
+    "kind": "instruction",
+    "text": "Guidance styled paragraph of some length to read as prose or instruction"
+   }
+  ],
+  "anchors": [
+   {
+    "block": 0,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "1.",
+    "text": "Intro",
+    "key": "intro",
+    "end": 6,
+    "rangeEnd": 6
+   }
+  ],
+  "styles": {
+   "body": "Normal",
+   "bullet": "ListBullet",
+   "number": "ListNumber",
+   "table": "TableGrid",
+   "caption": "Caption",
+   "heading1": "Heading1",
+   "heading2": "Heading2",
+   "defined": {
+    "bullet": true,
+    "number": true,
+    "table": true,
+    "caption": true
+   }
+  },
+  "contentWidthPx": 624
+ },
+ "controls": {
+  "version": 1,
+  "bodyStart": 225,
+  "bodyEnd": 2099,
+  "blocks": [
+   {
+    "start": 225,
+    "end": 417,
+    "kind": "heading",
+    "text": "Controls"
+   },
+   {
+    "start": 417,
+    "end": 636,
+    "kind": "boilerplate",
+    "text": "Before inside after"
+   },
+   {
+    "start": 636,
+    "end": 783,
+    "kind": "boilerplate",
+    "text": "bound"
+   },
+   {
+    "start": 783,
+    "end": 1067,
+    "kind": "boilerplate",
+    "text": "Heading in a control"
+   },
+   {
+    "start": 1067,
+    "end": 1323,
+    "kind": "instruction",
+    "text": "Filled control text"
+   },
+   {
+    "start": 1323,
+    "end": 1583,
+    "kind": "boilerplate",
+    "text": "Contents"
+   },
+   {
+    "start": 1583,
+    "end": 1893,
+    "kind": "placeholder",
+    "text": "Pick"
+   },
+   {
+    "start": 1893,
+    "end": 2099,
+    "kind": "placeholder",
+    "text": "Type here"
+   }
+  ],
+  "anchors": [
+   {
+    "block": 0,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "1.",
+    "text": "Controls",
+    "key": "controls",
+    "end": 8,
+    "rangeEnd": 8
+   }
+  ],
+  "styles": {
+   "body": "BodyText",
+   "bullet": "ListBullet",
+   "number": "ListNumber",
+   "table": "TableGrid",
+   "caption": "Caption",
+   "heading1": "Heading1",
+   "heading2": "Heading2",
+   "defined": {
+    "bullet": true,
+    "number": true,
+    "table": true,
+    "caption": true
+   }
+  },
+  "contentWidthPx": 624
+ },
+ "structural": {
+  "version": 1,
+  "bodyStart": 225,
+  "bodyEnd": 2623,
+  "blocks": [
+   {
+    "start": 225,
+    "end": 411,
+    "kind": "boilerplate",
+    "text": "Cover"
+   },
+   {
+    "start": 411,
+    "end": 481,
+    "kind": "boilerplate",
+    "text": ""
+   },
+   {
+    "start": 481,
+    "end": 564,
+    "kind": "boilerplate",
+    "text": "Field"
+   },
+   {
+    "start": 564,
+    "end": 570,
+    "kind": "boilerplate",
+    "text": ""
+   },
+   {
+    "start": 570,
+    "end": 644,
+    "kind": "boilerplate",
+    "text": ""
+   },
+   {
+    "start": 644,
+    "end": 701,
+    "kind": "boilerplate",
+    "text": ""
+   },
+   {
+    "start": 701,
+    "end": 794,
+    "kind": "boilerplate",
+    "text": "\"Quoted fixed wording\" must stay as written in every report."
+   },
+   {
+    "start": 794,
+    "end": 983,
+    "kind": "heading",
+    "text": "First"
+   },
+   {
+    "start": 983,
+    "end": 1053,
+    "kind": "boilerplate",
+    "text": ""
+   },
+   {
+    "start": 1053,
+    "end": 1136,
+    "kind": "boilerplate",
+    "text": "Field"
+   },
+   {
+    "start": 1136,
+    "end": 1142,
+    "kind": "body",
+    "text": ""
+   },
+   {
+    "start": 1142,
+    "end": 1216,
+    "kind": "body",
+    "text": ""
+   },
+   {
+    "start": 1216,
+    "end": 1273,
+    "kind": "body",
+    "text": ""
+   },
+   {
+    "start": 1273,
+    "end": 1366,
+    "kind": "boilerplate",
+    "text": "\"Quoted fixed wording\" must stay as written in every report."
+   },
+   {
+    "start": 1366,
+    "end": 1556,
+    "kind": "heading",
+    "text": "Second"
+   },
+   {
+    "start": 1556,
+    "end": 2623,
+    "kind": "table",
+    "text": "a b"
+   }
+  ],
+  "anchors": [
+   {
+    "block": 7,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "1.",
+    "text": "First",
+    "key": "first",
+    "end": 14,
+    "rangeEnd": 16
+   },
+   {
+    "block": 14,
+    "styleId": "Heading2",
+    "level": 2,
+    "number": "1.1",
+    "text": "Second",
+    "key": "second",
+    "end": 16,
+    "rangeEnd": 16
+   }
+  ],
+  "styles": {
+   "body": "Normal",
+   "bullet": "ListBullet",
+   "number": "ListNumber",
+   "table": "TableGrid",
+   "caption": "Caption",
+   "heading1": "Heading1",
+   "heading2": "Heading2",
+   "defined": {
+    "bullet": true,
+    "number": true,
+    "table": true,
+    "caption": true
+   }
+  },
+  "contentWidthPx": 624
+ },
+ "numbered": {
+  "version": 1,
+  "bodyStart": 225,
+  "bodyEnd": 1066,
+  "blocks": [
+   {
+    "start": 225,
+    "end": 422,
+    "kind": "heading",
+    "text": "1. Typed heading"
+   },
+   {
+    "start": 422,
+    "end": 616,
+    "kind": "body",
+    "text": "A bullet"
+   },
+   {
+    "start": 616,
+    "end": 810,
+    "kind": "body",
+    "text": "A number"
+   },
+   {
+    "start": 810,
+    "end": 1009,
+    "kind": "body",
+    "text": "Table 1. Caption"
+   },
+   {
+    "start": 1009,
+    "end": 1066,
+    "kind": "boilerplate",
+    "text": ""
+   }
+  ],
+  "anchors": [
+   {
+    "block": 0,
+    "styleId": "Heading1",
+    "level": 1,
+    "number": "1.",
+    "text": "1. Typed heading",
+    "key": "typed-heading",
+    "end": 5,
+    "rangeEnd": 5
+   }
+  ],
+  "styles": {
+   "body": "Caption",
+   "bullet": "ListBullet",
+   "number": "ListNumber",
+   "table": "TableGrid",
+   "caption": "Caption",
+   "heading1": "Heading1",
+   "heading2": "Heading2",
+   "defined": {
+    "bullet": true,
+    "number": true,
+    "table": true,
+    "caption": true
+   }
+  },
+  "contentWidthPx": 624
+ }
+}

@@ -1,0 +1,21 @@
+# Knowledge
+
+Sources uses the signed web boundary at `/api/knowledge/`. Generated request and reply types come from `contracts/search-v2.openapi.yaml`. The contract id is `search-contract-2`; the additive interface has eleven tools, including canonical review history. Regenerate with `npm run search-contract` and verify with `npm run search-contract:check`.
+
+Catalog, search, complete native reads, table checks, PDF-word proof and feedback all go through the search service. The server uses its runtime identity for an HTTPS service-audience token. A traffic-tag URL requires `DOCGEN_WEB_TOOL_AUDIENCE` set to the canonical HTTPS service origin. A loopback HTTP origin uses no token. Browser requests use the signed session and same-origin POST validation. Caller identity on answers and feedback is derived from the session.
+
+Every active signed-in user may open Sources and Review. Standards retains the original reader roles. Only the canonical administrator persona may open Benchmarks. Page roles are checked before rendering and in the server page guard. Asset routes authorize membership before fetching bounded image bytes. They never forward an upstream destination supplied in a reply.
+
+Sources filters and reader selection live in the URL. An empty chosen or filtered scope produces no search or answer call. Catalog-only topbar suggestions make no typeahead request. Search results group native passages by document. Figure descriptions are navigation aids and are never cited. Printed HTML preserves merged cells and superscripts while removing executable markup and external destinations.
+
+The reader loads a selected page promptly, then completes ordered section and chunk indexes through bounded page-range reads. Catalog counts are checked before an index is treated as complete. The current contract has no continuation token; page-range partitioning and count checks prevent silent truncation. Chunk and table views page in groups of 50. Proof geometry uses PDF points and current passage matching, with cancellation and URL keys preventing late replies from painting a newer page.
+
+Source conversations retain independent turns across client navigation. Default Ask scope follows the current readable document, filtered catalog or latest result documents; widening is explicit. Citation targets are checked with native reads before an answer is presented. Numeric styling requires accepted service checks; lost signs and unchecked numbers stay unverified. A transient answer failure may yield explicitly labelled source excerpts, without an automatic answer retry.
+
+Review feedback does not modify automatic table flags. Problem reports require a comment and a confirmation. History is bounded to 500 items; latest table state is read independently of that bound. Ordinary chunk votes and table reviews remain distinct. An ambiguous write outcome asks the reviewer to check canonical history before another submission.
+
+Standards pages show ALPHA, the in-testing notice and illustrative lifecycle states. They perform no standards writes or agent consumption. Benchmarks reads the read-only dashboard views and protected private gallery.
+
+Old `/library` and `/playground` links temporarily redirect to Sources, preserving duplicate, empty and unknown query values. Historical selections produce a visible notice. Source selection and Ground use bounded native service replies. Obsolete document, run, ask, feedback, proof and original-download endpoints have no handler and return 404. New generated-document citations are limited to that document’s chosen native sources; saved history is not rewritten. The direct knowledge store is removed.
+
+`npm run test:browser` runs synthetic-only browser checks with the local service on 127.0.0.1:8022 and the memory/dev app on port 3001. Browser output goes to `/tmp/docgen-web-browser-results`; screenshots, video and traces are disabled. `KNOWLEDGE_BROWSER_EXTERNAL=1` uses existing synthetic processes, and `KNOWLEDGE_TEST_BASE_URL` selects their browser-visible origin for an isolated runner. `npm run rehearse:knowledge` uses an already-running app and selects only the read-only operator route test; it starts no servers and intercepts no service responses.
